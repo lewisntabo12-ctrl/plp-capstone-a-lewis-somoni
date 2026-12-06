@@ -1,0 +1,11 @@
+Operation,Rows_Affected,Details
+Duplicate removal,5268,"Removed exact duplicate rows, keeping first occurrence."
+Text standardisation,0,Converted text fields to string and removed leading/trailing whitespace.
+Data type standardisation,536641,"Standardised text, numeric, customer ID and date columns."
+Missing value assessment,136491,"Retained 135,037 missing customer IDs and 1,454 missing descriptions. These records may still be useful for sales analysis."
+Cancellation identification,9251,Flagged invoices beginning with C.
+Potential return identification,1336,Flagged negative quantities outside cancellation invoices.
+Non-positive price identification,2512,Flagged zero and negative unit prices. Preserved records for separate investigation.
+Bad-debt adjustment identification,3,Identified bad-debt adjustment records.
+Line value calculation,536641,Calculated Quantity multiplied by UnitPrice.
+Standard sales identification,524877,Identified ordinary positive-quantity sales with valid prices and dates.

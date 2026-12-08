@@ -34,7 +34,7 @@ Python, pandas, NumPy, Matplotlib, Seaborn, SciPy, SQLite, SQL, Excel, Looker St
 5. Run notebooks in order: 01_cleaning, 02_eda and 03_analysis.
 
 ## Dashboard
-Insert your public Looker Studio dashboard link here.
+https://datastudio.google.com/reporting/d7edcfe4-6f60-4daa-8dfe-b424f9a1c744
 
 ## Limitations
 The dataset is historical and represents a UK-based retailer. It contains no operating cost information, so profitability cannot be calculated. The analysis is descriptive, not predictive.
